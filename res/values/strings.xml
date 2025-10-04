@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Student Grade Calculator</string>
+
+
+    <!-- Titles -->
+    <string name="title">Student Grade Calculator</string>
+
+
+    <!-- Inputs -->
+    <string name="hint_name">Student Name</string>
+    <string name="hint_mark1">Marks in Subject 1</string>
+    <string name="hint_mark2">Marks in Subject 2</string>
+    <string name="hint_mark3">Marks in Subject 3</string>
+
+
+    <!-- Buttons -->
+    <string name="btn_calculate">Calculate Grade</string>
+    <string name="btn_reset">Reset</string>
+
+
+    <!-- Validation -->
+    <string name="toast_enter_all">Please enter name and all three marks.</string>
+    <string name="toast_invalid_range">Marks must be between 0 and 100.</string>
+
+
+    <!-- Results -->
+    <string name="result_title">Result</string>
+    <string name="result_name">Name: %1$s</string>
+    <string name="result_average">Average: %1$.2f</string>
+    <string name="result_grade">Grade: %1$s</string>
+
+
+    <!-- Accessibility -->
+    <string name="cd_logo">App Logo</string>
+</resources>
